@@ -1,5 +1,11 @@
 # 🛡 ReviewScan Pro v5 — Fake Review Detection System
-
+# Authors
+    1. V.Bindu Priya(Y22ACS581)
+    2. P.Yaswitha(Y22ACS523)
+    3. K.Hanuman(Y22ACS483)
+    4. N.Manikanta(Y22ACS512)
+    5. N.Kumara Swamy(Y22ACS510)
+    
 **88.55% accurate** fake review detection with explainable AI. Combines semantic analysis (SBERT), behavioral profiling, and fuzzy logic on 26,958 Yelp reviews (AUC-ROC 0.9347).
 
 ---
